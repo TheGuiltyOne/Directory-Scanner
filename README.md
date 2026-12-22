@@ -2,7 +2,7 @@
 
 En letvægts directory scanner skrevet i Go. Den scanner en hjemmeside eller et lokalt miljø for kendte stier og filer ud fra en wordlist ved hjælp af samtidige requests.
 
-![Preview](assets/screenshot.png)
+![Preview](assets/Screenshot.png)
 
 ## Krav
 
