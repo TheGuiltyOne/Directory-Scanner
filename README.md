@@ -53,24 +53,21 @@ Threads: 10 | User-Agent: Mozilla/5.0
 --------------------------------------------------
 Status: 20 / 20 scanned. Finished in 12ms.
 --------------------------------------------------
-```
-
-<p style="font-family: monospace; background: #0d1117; color: #c9d1d9; padding: 12px; border-radius: 6px; line-height: 1.6;">
-<span style="color: #3fb950;">200</span>&nbsp; http://127.0.0.1:8000/admin<br>
-<span style="color: #3fb950;">200</span>&nbsp; http://127.0.0.1:8000/api<br>
-<span style="color: #3fb950;">200</span>&nbsp; http://127.0.0.1:8000/backup<br>
-<span style="color: #3fb950;">200</span>&nbsp; http://127.0.0.1:8000/config<br>
-<span style="color: #3fb950;">200</span>&nbsp; http://127.0.0.1:8000/dashboard<br>
-<span style="color: #3fb950;">200</span>&nbsp; http://127.0.0.1:8000/index<br>
-<span style="color: #3fb950;">200</span>&nbsp; http://127.0.0.1:8000/login<br>
-<span style="color: #3fb950;">200</span>&nbsp; http://127.0.0.1:8000/uploads<br>
-<span style="color: #39c5cf;">301</span>&nbsp; http://127.0.0.1:8000/old<br>
-<span style="color: #39c5cf;">302</span>&nbsp; http://127.0.0.1:8000/legacy<br>
-<span style="color: #d29922;">403</span>&nbsp; http://127.0.0.1:8000/secret<br>
-<span style="color: #f85149;">500</span>&nbsp; http://127.0.0.1:8000/error<br>
---------------------------------------------------<br>
+200  http://127.0.0.1:8000/admin
+200  http://127.0.0.1:8000/api
+200  http://127.0.0.1:8000/backup
+200  http://127.0.0.1:8000/config
+200  http://127.0.0.1:8000/dashboard
+200  http://127.0.0.1:8000/index
+200  http://127.0.0.1:8000/login
+200  http://127.0.0.1:8000/uploads
+301  http://127.0.0.1:8000/old
+302  http://127.0.0.1:8000/legacy
+403  http://127.0.0.1:8000/secret
+500  http://127.0.0.1:8000/error
+--------------------------------------------------
 Done. 8 results.
-</p>
+```
 
 ## Disclaimer
 
